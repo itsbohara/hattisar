@@ -22,7 +22,6 @@ jobs:
         with:
           node-version: 24
           cache: pnpm
-          registry-url: https://registry.npmjs.org
       # A tag on an unmerged commit would publish code the required checks never passed.
       - name: Check the tag is on main and matches cli/package.json
         run: |
