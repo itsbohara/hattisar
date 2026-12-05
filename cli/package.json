@@ -1,7 +1,20 @@
 {
   "name": "hattisar",
-  "version": "0.4.0",
-  "description": "Command line client for hattisar's JSON API",
+  "version": "0.4.1",
+  "description": "CLI for hattisar — multi-project Postgres databases for self-hosted Supabase Studio",
+  "keywords": [
+    "supabase",
+    "supabase-studio",
+    "self-hosted",
+    "postgres",
+    "postgresql",
+    "multi-project",
+    "database",
+    "supavisor",
+    "backups",
+    "cli"
+  ],
+  "homepage": "https://github.com/itsbohara/hattisar#readme",
   "license": "Apache-2.0",
   "repository": {
     "type": "git",

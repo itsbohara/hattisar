@@ -1,7 +1,15 @@
 # hattisar CLI
 
-Command line client for a [hattisar](https://github.com/itsbohara/hattisar) server's JSON API.
-Node 24 or newer, no dependencies.
+Command line client for [hattisar](https://github.com/itsbohara/hattisar) — **multi-project
+Postgres databases for self-hosted Supabase Studio**.
+
+Self-hosted Supabase gives you one project; hattisar puts many Postgres databases behind one stock
+Supabase Studio and one login — on a shared dev box or dedicated boxes — with Supavisor connection
+strings, S3 backups, and soft delete. This CLI drives projects, connection URLs, backups and boxes
+from your terminal or CI through a hattisar server's JSON API. Node 24 or newer, no dependencies.
+
+> Not affiliated with Supabase. "Supabase" is used only to name the software hattisar works with.
+> To run the server itself, see the [hattisar repository](https://github.com/itsbohara/hattisar#production).
 
 ```sh
 npm install -g hattisar     # or run it once with npx hattisar
