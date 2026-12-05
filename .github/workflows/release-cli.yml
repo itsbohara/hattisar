@@ -37,7 +37,7 @@ jobs:
       - run: pnpm lint
       - run: pnpm typecheck
       - run: pnpm test
-      # Trusted publishing (OIDC) needs npm 11.5.1 or later; NPM_TOKEN is used when it is set.
+      # Trusted publishing (OIDC) needs npm 11.5.1 or later and no NODE_AUTH_TOKEN set.
       - run: npm install -g npm@11
       - name: Pack
         working-directory: cli
@@ -45,8 +45,6 @@ jobs:
       - name: Publish to npm
         working-directory: cli
         run: npm publish "hattisar-$VERSION.tgz" --provenance --access public
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
       - name: Create the GitHub release
         run: >
           gh release create "$GITHUB_REF_NAME" "cli/hattisar-$VERSION.tgz"
